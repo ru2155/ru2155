@@ -4,4 +4,4 @@ I recently completed my MS in Computer Science at Columbia University, where I f
 
 **Tech**: Python, C, C++, SQL, Java, Bash
 
-📫 [LinkedIn](https://linkedin.com/in/richard_uzeel)
+📫 [LinkedIn](https://linkedin.com/in/richarduzeel)
